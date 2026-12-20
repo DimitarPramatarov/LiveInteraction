@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LiveInteraction.Host/LiveInteraction.Host.csproj" />
+  </Folder>
+  <Folder Name="/src/Games/Genesis/">
+    <Project Path="src/Games/Genesis/Genesis.Server/Genesis.Server.csproj" />
+    <Project Path="src/Games/Genesis/Genesis.Simulation/Genesis.Simulation.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Genesis.Simulation.Tests/Genesis.Simulation.Tests.csproj" />
+  </Folder>
+</Solution>

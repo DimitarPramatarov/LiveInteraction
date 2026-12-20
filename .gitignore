@@ -1,0 +1,32 @@
+# Local AI and team files, never published
+.claude/
+.agents/
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+
+# Build output
+bin/
+obj/
+node_modules/
+dist/
+TestResults/
+src/LiveInteraction.Host/wwwroot/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Secrets and local data
+.env
+.env.*
+*.local.json
+*.local.md
+*.pfx
+*.db
+*.db-shm
+*.db-wal
+*.log
